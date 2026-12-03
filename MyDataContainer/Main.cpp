@@ -1,12 +1,13 @@
 ﻿#include "pch.h"
 #include <iostream>
 #include <vector>
-
-
-#include "ArrayList.cpp"
 #include "LinkedList"
+#include "ArrayList.cpp"
+
 int main()
 {
+	LinkedList<int> a;
+
 	ArrayList<int> myArrayList =  ArrayList<int>();;
 	ArrayList<int>::iterator a;
 	myArrayList.push_back(5);

@@ -57,16 +57,17 @@ public:	//public Functions
 	{
 		for (int i = 0; i < _Size; i++)
 		{
-			printf("Value : %d , Address : %d\n", _Container[i], &_Container[i]);
+			printf("Value : %d  .Address : %p\n", _Container[i], &_Container[i]);
 		}
 	}
 	void push_back(DataType data)
-	{
+	{ 
+		if (_Size == _Capacity) reserve(_Capacity * 2);
 		_Container[++_Size -1 ] = data;
 	}
 	iterator erase(iterator eraseIterator)
 	{
-		
+		-
 	}
 };
 template <typename _Ty>
